@@ -18,11 +18,11 @@ While it was previously possible to download ipa files using this tool and insta
 
 ## Troubleshooting
 
-**Error: an unknown error has occurred (when using 2FA)**
+### Error: an unknown error has occurred (when using 2FA)
 
 See [issue #30](https://github.com/majd/ipatool/issues/30#issuecomment-977852648).
 
-**Error: Library not loaded: @rpath/libswift_Concurrency.dylib**
+### Error: Library not loaded: @rpath/libswift_Concurrency.dylib
 
 If you encounter the error above when using macOS Catalina or Big Sur, you need to install the Swift 5.5 runtime.
 

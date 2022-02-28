@@ -24,7 +24,7 @@ See [issue #30](https://github.com/majd/ipatool/issues/30#issuecomment-977852648
 
 ### Error: Library not loaded: @rpath/libswift_Concurrency.dylib
 
-If you encounter the error above when using macOS Catalina or Big Sur, you need to install the Swift 5.5 runtime.
+If you encounter the error above when using macOS Monterey, install Xcode 13 (or newer). If you encounter this error on older versions of macOS, you need to install the Swift 5.5 runtime.
 
 ```
 curl -O https://download.swift.org/swift-5.5.3-release/xcode/swift-5.5.3-RELEASE/swift-5.5.3-RELEASE-osx.pkg

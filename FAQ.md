@@ -22,7 +22,7 @@ While it was previously possible to download ipa files using this tool and insta
 > &nbsp;&nbsp;&nbsp;&nbsp;Referenced from: /opt/homebrew/bin/ipatool  
 > &nbsp;&nbsp;&nbsp;&nbsp;Reason: image not found  
 
-#### macOS Big Sur or newer
+#### macOS 11.3 or later
 
 Install Xcode from the [App Store](https://apps.apple.com/us/app/xcode/id497799835?mt=12) and run the following command:
 
@@ -32,7 +32,7 @@ echo 'export DYLD_LIBRARY_PATH=/Applications/Xcode.app/Contents/Developer/Toolch
 
 Restart your current shell session for changes to take effect.
 
-#### macOS Catalina
+#### macOS 10.15 - 11.2
 
 Install the Swift 5.5 runtime:
 

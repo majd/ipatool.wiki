@@ -18,13 +18,23 @@ While it was previously possible to download ipa files using this tool and insta
 
 ## Troubleshooting
 
-### Error: an unknown error has occurred (when using 2FA)
+> dyld: Library not loaded: @rpath/libswift_Concurrency.dylib  
+> &nbsp;&nbsp;&nbsp;&nbsp;Referenced from: /opt/homebrew/bin/ipatool  
+> &nbsp;&nbsp;&nbsp;&nbsp;Reason: image not found  
 
-See [issue #30](https://github.com/majd/ipatool/issues/30#issuecomment-977852648).
+#### macOS Big Sur or newer
 
-### Error: Library not loaded: @rpath/libswift_Concurrency.dylib
+Install Xcode from the [App Store](https://apps.apple.com/us/app/xcode/id497799835?mt=12) and run the following command:
 
-If you encounter the error above when using macOS Monterey, install Xcode 13 (or newer). If you encounter this error on older versions of macOS, you need to install the Swift 5.5 runtime.
+```
+echo 'export DYLD_LIBRARY_PATH=/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift-5.5/macosx' >> .zshrc
+```
+
+Restart your current shell session for changes to take effect.
+
+#### macOS Catalina
+
+Install the Swift 5.5 runtime:
 
 ```
 curl -O https://download.swift.org/swift-5.5.3-release/xcode/swift-5.5.3-RELEASE/swift-5.5.3-RELEASE-osx.pkg
@@ -32,4 +42,4 @@ sudo installer -pkg swift-5.5.3-RELEASE-osx.pkg -target
 echo 'export DYLD_LIBRARY_PATH=/Library/Developer/Toolchains/swift-5.5.3-RELEASE.xctoolchain/usr/lib/swift/macosx' >> .zshrc
 ```
 
-Restart your terminal afterwards.
+Restart your current shell session for changes to take effect.

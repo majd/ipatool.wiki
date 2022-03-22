@@ -10,7 +10,7 @@ Maybe, but probably not. While this tool communicates with iTunes and the App St
 
 ### Can I use this tool to download paid apps without paying for them?
 
-No. This is is not a piracy tool; you can only download apps that you have previously installed on your iOS device. This limitation applies to free apps as well. Essentially, your account must already have a license for the app you are trying to download.
+No. This is is not a piracy tool; you can only download apps that you own. Essentially, your account must already have a license for the app you are trying to download.
 
 ### Can I use this tool to sideload unsupported iOS apps on Apple Silicon Macs?
 

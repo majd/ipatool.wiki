@@ -2,7 +2,7 @@
 
 ### Are my Apple ID credentials stored safely?
 
-The tool does not store your credentials anywhere and it only communicates with Apple servers directly. Feel free to go through the source code.
+The tool does not store your credentials on any remote server and only communicates with Apple servers directly. Feel free to go through the source code.
 
 ### Will my Apple ID get flagged for using this tool?
 

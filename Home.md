@@ -1,6 +1,6 @@
 ## Requirements
 
-- macOS 10.15 or later.
+- macOS 10.11 or later.
 - Apple ID set up to use the App Store.
 
 ## Installation

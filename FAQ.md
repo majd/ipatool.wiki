@@ -1,5 +1,11 @@
 ## Frequently asked questions
 
+### Why am I being prompted for a 2FA code?
+
+Two-factor authentication is an extra layer of security for your Apple ID designed to ensure that you’re the only one who can access your account — even if someone knows your password.
+
+If you have enabled two-factor authentication for your Apple ID, you will need to provide a 2FA code when authenticating using ipatool. You can follow [the guide provided by Apple](https://support.apple.com/en-us/HT204974) for obtaining a 2FA code on your iOS or macOS device.
+
 ### Are my Apple ID credentials stored safely?
 
 The tool does not store your credentials on any remote server and only communicates with Apple servers directly. Feel free to go through the source code.
